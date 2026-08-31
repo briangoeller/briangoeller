@@ -20,16 +20,19 @@ A journey-anchored customer persona prompt generator for product and experience 
 
 **[Framework Catalog](https://github.com/briangoeller/Framework-Catalog)** — 
 Cross-disciplinary framework collection.
-· [source](https://github.com/briangoeller/Horizon-Risk-Assessment/)
-
-**[Horizon Risk Assessment](https://github.com/briangoeller/Horizon-Risk-Assessment)** — 
 · [source](https://briangoeller.github.io/Framework-Catalog/index.html)
 
+**[Horizon Risk Assessment](https://github.com/briangoeller/Horizon-Risk-Assessment)** — 
+Interactive guide to assessing risks in the banking sector
+· [source](https://github.com/briangoeller/Horizon-Risk-Assessment/)
+
 **[Growth Tax Model](https://github.com/briangoeller/Growth-Tax-Model)** — 
+Common sense approach to taxation
 · [source](https://briangoeller.github.io/Buildaburger/burger.html?id=growth-indexed-taxation)
 
 **[The Opacity Thesis](https://github.com/briangoeller/The-Opacity-Thesis)** — 
-[
+An argument for how AGI will appear
+· [source][https://briangoeller.github.io/Buildaburger/burger.html?id=opacity-thesis
 
 **[Buildaburger](https://github.com/briangoeller/Buildaburger)** — 
 Portfolio of projects ready to see the light of day.
