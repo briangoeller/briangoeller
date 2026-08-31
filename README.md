@@ -24,7 +24,6 @@ Cross-disciplinary framework collection.
 
 **[Horizon Risk Assessment](https://briangoeller.github.io/Horizon-Risk-Assessment/)** — 
 Community banking disruption assessment. 
-· [source](https://github.com/briangoeller/Horizon-Risk-Assessment)
 · [source](https://briangoeller.github.io/Horizon-Risk-Assessment/)
 
 **[Growth Tax Model](https://github.com/briangoeller/Growth-Tax-Model)** — 
