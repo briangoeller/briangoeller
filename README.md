@@ -32,7 +32,7 @@ Common sense approach to taxation
 
 **[The Opacity Thesis](https://github.com/briangoeller/The-Opacity-Thesis)** — 
 An argument for how AGI will appear
-· [source][https://briangoeller.github.io/Buildaburger/burger.html?id=opacity-thesis
+· [source](https://briangoeller.github.io/Buildaburger/burger.html?id=opacity-thesis)
 
 **[Buildaburger](https://github.com/briangoeller/Buildaburger)** — 
 Portfolio of projects ready to see the light of day.
