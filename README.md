@@ -16,7 +16,7 @@ whose territory converted. Live FDIC BankFind data.
 
 **[Journey Persona Tool](https://github.com/briangoeller/journey-persona-tool)** — 
 A journey-anchored customer persona prompt generator for product and experience teams.
-· [source]https://briangoeller.github.io/journey-persona-tool/persona-prompt-generator-v2.html
+· [source](https://briangoeller.github.io/journey-persona-tool/persona-prompt-generator-v2.html)
 
 **[Framework Catalog](https://github.com/briangoeller/Framework-Catalog)** — 
 Cross-disciplinary framework collection.
