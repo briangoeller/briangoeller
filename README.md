@@ -16,21 +16,24 @@ whose territory converted. Live FDIC BankFind data.
 
 **[Journey Persona Tool](https://github.com/briangoeller/journey-persona-tool)** — 
 A journey-anchored customer persona prompt generator for product and experience teams.
+· [source]https://briangoeller.github.io/journey-persona-tool/persona-prompt-generator-v2.html
 
 **[Framework Catalog](https://github.com/briangoeller/Framework-Catalog)** — 
 Cross-disciplinary framework collection.
+· [source](https://github.com/briangoeller/Horizon-Risk-Assessment/)
 
 **[Horizon Risk Assessment](https://github.com/briangoeller/Horizon-Risk-Assessment)** — 
-[one line on what it does]
+· [source](https://briangoeller.github.io/Framework-Catalog/index.html)
 
 **[Growth Tax Model](https://github.com/briangoeller/Growth-Tax-Model)** — 
-[one line]
+· [source](https://briangoeller.github.io/Buildaburger/burger.html?id=growth-indexed-taxation)
 
 **[The Opacity Thesis](https://github.com/briangoeller/The-Opacity-Thesis)** — 
-[one line]
+[
 
 **[Buildaburger](https://github.com/briangoeller/Buildaburger)** — 
 Portfolio of projects ready to see the light of day.
+· [source](https://briangoeller.github.io/Buildaburger/index.html)
 
 ---
 
