@@ -1,16 +1,38 @@
-## Hi there 👋
+# Brian Goeller
 
-<!--
-**briangoeller/briangoeller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solving problems one...problem at a time. Ok, probably five at a time.
 
-Here are some ideas to get you started:
+Community banking — strategy, technology, and the ground it stands on.
+I write at [briangoeller.substack.com](https://briangoeller.substack.com/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Things I've built
+
+**[The Ground Beneath the Banks](https://briangoeller.github.io/Ground-Beneath-the-Banks/)** — 
+Upper Midwest community bank consolidation, 1990–2026. Not how many disappeared, but 
+whose territory converted. Live FDIC BankFind data. 
+· [source](https://github.com/briangoeller/Ground-Beneath-the-Banks)
+
+**[Journey Persona Tool](https://github.com/briangoeller/journey-persona-tool)** — 
+A journey-anchored customer persona prompt generator for product and experience teams.
+
+**[Framework Catalog](https://github.com/briangoeller/Framework-Catalog)** — 
+Cross-disciplinary framework collection.
+
+**[Horizon Risk Assessment](https://github.com/briangoeller/Horizon-Risk-Assessment)** — 
+[one line on what it does]
+
+**[Growth Tax Model](https://github.com/briangoeller/Growth-Tax-Model)** — 
+[one line]
+
+**[The Opacity Thesis](https://github.com/briangoeller/The-Opacity-Thesis)** — 
+[one line]
+
+**[Buildaburger](https://github.com/briangoeller/Buildaburger)** — 
+Portfolio of projects ready to see the light of day.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/brian-goeller-coherence) · 
+[Substack](https://briangoeller.substack.com/)
