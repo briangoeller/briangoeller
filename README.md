@@ -22,9 +22,9 @@ A journey-anchored customer persona prompt generator for product and experience 
 Cross-disciplinary framework collection.
 · [source](https://briangoeller.github.io/Framework-Catalog/index.html)
 
-**[Horizon Risk Assessment](https://github.com/briangoeller/Horizon-Risk-Assessment)** — 
-Interactive guide to assessing risks in the banking sector
-· [source](https://briangoeller.github.io/Horizon-Risk-Assessment/)
+**[Horizon Risk Assessment](https://briangoeller.github.io/Horizon-Risk-Assessment/)** — 
+Community banking disruption assessment. 
+· [source](https://github.com/briangoeller/Horizon-Risk-Assessment)
 
 **[Growth Tax Model](https://github.com/briangoeller/Growth-Tax-Model)** — 
 Common sense approach to taxation
